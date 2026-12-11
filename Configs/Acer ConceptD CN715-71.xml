@@ -1,0 +1,93 @@
+<?xml version="1.0"?>
+<FanControlConfigV2 xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <NotebookModel>ConceptD CN715-71</NotebookModel>
+  <Author>Abdul Rafay Moeen</Author>
+  <EcPollInterval>3000</EcPollInterval>
+  <ReadWriteWords>false</ReadWriteWords>
+  <CriticalTemperature>85</CriticalTemperature>
+  <FanConfigurations>
+    <FanConfiguration>
+      <ReadRegister>149</ReadRegister>
+      <WriteRegister>148</WriteRegister>
+      <MinSpeedValue>255</MinSpeedValue>
+      <MaxSpeedValue>98</MaxSpeedValue>
+      <ResetRequired>true</ResetRequired>
+      <FanSpeedResetValue>255</FanSpeedResetValue>
+      <FanDisplayName>Fan 1</FanDisplayName>
+      <TemperatureThresholds>
+        <TemperatureThreshold><UpThreshold>0</UpThreshold><DownThreshold>0</DownThreshold><FanSpeed>0</FanSpeed></TemperatureThreshold>
+        <TemperatureThreshold><UpThreshold>55</UpThreshold><DownThreshold>48</DownThreshold><FanSpeed>20</FanSpeed></TemperatureThreshold>
+        <TemperatureThreshold><UpThreshold>65</UpThreshold><DownThreshold>58</DownThreshold><FanSpeed>45</FanSpeed></TemperatureThreshold>
+        <TemperatureThreshold><UpThreshold>72</UpThreshold><DownThreshold>66</DownThreshold><FanSpeed>70</FanSpeed></TemperatureThreshold>
+        <TemperatureThreshold><UpThreshold>78</UpThreshold><DownThreshold>72</DownThreshold><FanSpeed>100</FanSpeed></TemperatureThreshold>
+      </TemperatureThresholds>
+      <FanSpeedPercentageOverrides />
+    </FanConfiguration>
+    <FanConfiguration>
+      <ReadRegister>152</ReadRegister>
+      <WriteRegister>151</WriteRegister>
+      <MinSpeedValue>255</MinSpeedValue>
+      <MaxSpeedValue>98</MaxSpeedValue>
+      <ResetRequired>true</ResetRequired>
+      <FanSpeedResetValue>255</FanSpeedResetValue>
+      <FanDisplayName>Fan 2</FanDisplayName>
+      <TemperatureThresholds>
+        <TemperatureThreshold><UpThreshold>0</UpThreshold><DownThreshold>0</DownThreshold><FanSpeed>0</FanSpeed></TemperatureThreshold>
+        <TemperatureThreshold><UpThreshold>55</UpThreshold><DownThreshold>48</DownThreshold><FanSpeed>20</FanSpeed></TemperatureThreshold>
+        <TemperatureThreshold><UpThreshold>65</UpThreshold><DownThreshold>58</DownThreshold><FanSpeed>45</FanSpeed></TemperatureThreshold>
+        <TemperatureThreshold><UpThreshold>72</UpThreshold><DownThreshold>66</DownThreshold><FanSpeed>70</FanSpeed></TemperatureThreshold>
+        <TemperatureThreshold><UpThreshold>78</UpThreshold><DownThreshold>72</DownThreshold><FanSpeed>100</FanSpeed></TemperatureThreshold>
+      </TemperatureThresholds>
+      <FanSpeedPercentageOverrides />
+    </FanConfiguration>
+    <FanConfiguration>
+      <ReadRegister>156</ReadRegister>
+      <WriteRegister>155</WriteRegister>
+      <MinSpeedValue>255</MinSpeedValue>
+      <MaxSpeedValue>98</MaxSpeedValue>
+      <ResetRequired>true</ResetRequired>
+      <FanSpeedResetValue>255</FanSpeedResetValue>
+      <FanDisplayName>Fan 3 (metal)</FanDisplayName>
+      <TemperatureThresholds>
+        <TemperatureThreshold><UpThreshold>0</UpThreshold><DownThreshold>0</DownThreshold><FanSpeed>0</FanSpeed></TemperatureThreshold>
+        <TemperatureThreshold><UpThreshold>55</UpThreshold><DownThreshold>48</DownThreshold><FanSpeed>20</FanSpeed></TemperatureThreshold>
+        <TemperatureThreshold><UpThreshold>65</UpThreshold><DownThreshold>58</DownThreshold><FanSpeed>45</FanSpeed></TemperatureThreshold>
+        <TemperatureThreshold><UpThreshold>72</UpThreshold><DownThreshold>66</DownThreshold><FanSpeed>70</FanSpeed></TemperatureThreshold>
+        <TemperatureThreshold><UpThreshold>78</UpThreshold><DownThreshold>72</DownThreshold><FanSpeed>100</FanSpeed></TemperatureThreshold>
+      </TemperatureThresholds>
+      <FanSpeedPercentageOverrides />
+    </FanConfiguration>
+  </FanConfigurations>
+  <RegisterWriteConfigurations>
+    <RegisterWriteConfiguration>
+      <WriteMode>Set</WriteMode>
+      <WriteOccasion>OnInitialization</WriteOccasion>
+      <Register>147</Register>
+      <Value>20</Value>
+      <ResetRequired>true</ResetRequired>
+      <ResetValue>4</ResetValue>
+      <ResetWriteMode>Set</ResetWriteMode>
+      <Description>Fan 1 manual mode</Description>
+    </RegisterWriteConfiguration>
+    <RegisterWriteConfiguration>
+      <WriteMode>Set</WriteMode>
+      <WriteOccasion>OnInitialization</WriteOccasion>
+      <Register>150</Register>
+      <Value>20</Value>
+      <ResetRequired>true</ResetRequired>
+      <ResetValue>4</ResetValue>
+      <ResetWriteMode>Set</ResetWriteMode>
+      <Description>Fan 2 manual mode</Description>
+    </RegisterWriteConfiguration>
+    <RegisterWriteConfiguration>
+      <WriteMode>Set</WriteMode>
+      <WriteOccasion>OnInitialization</WriteOccasion>
+      <Register>154</Register>
+      <Value>20</Value>
+      <ResetRequired>true</ResetRequired>
+      <ResetValue>4</ResetValue>
+      <ResetWriteMode>Set</ResetWriteMode>
+      <Description>Fan 3 manual mode</Description>
+    </RegisterWriteConfiguration>
+  </RegisterWriteConfigurations>
+</FanControlConfigV2>
